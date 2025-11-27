@@ -1,0 +1,8 @@
+{
+  "name": "TerangaFlow",
+  "description": "Gestion commerciale intelligente pour l'Afrique de l'Ouest. Gérez stocks, ventes et crédits clients par la voix et l'image grâce à l'IA.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
